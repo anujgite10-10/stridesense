@@ -1,0 +1,11 @@
+read_verilog rtl/spi_slave.v rtl/spike_encoder.v rtl/event_fifo.v rtl/resonator_core.v rtl/readout.v rtl/sequencer.v rtl/stridesense_core.v rtl/stridesense_chip.v pnr/blackbox.v
+hierarchy -check -top stridesense_chip
+synth -top stridesense_chip -run :fine
+synth -top stridesense_chip -run fine:check
+dfflibmap -liberty tools/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty tools/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -D 20000
+hilomap -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+setundef -zero
+opt_clean -purge
+tee -o results/synth_stat.txt stat -liberty tools/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr -noexpr -nohex -nodec results/netlist_synth.v

@@ -1,0 +1,65 @@
+OpenROAD 2.0-12381-g01bba3695 
+[INFO ORD-0030] Using 2 thread(s).
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin AMUXBUS_A missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin AMUXBUS_B missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin PAD_A_ESD_0_H missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin PAD_A_ESD_1_H missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin PAD_A_NOESD_H missing from liberty cell.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0008] extracting parasitics of stridesense_chip ...
+[INFO RCX-0435] Reading extraction model file tools/orfs/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation stridesense_chip (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 28456 rc segments
+[INFO RCX-0439] Coupling Cap extraction stridesense_chip ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0043] 68180 wires to be extracted
+[INFO RCX-0442] 14% completion -- 10147 wires have been extracted
+[INFO RCX-0442] 43% completion -- 29938 wires have been extracted
+[INFO RCX-0442] 54% completion -- 37270 wires have been extracted
+[INFO RCX-0442] 100% completion -- 68180 wires have been extracted
+[INFO RCX-0045] Extract 5404 nets, 33844 rsegs, 33844 caps, 70308 ccs
+[INFO RCX-0015] Finished extracting stridesense_chip.
+[INFO RCX-0016] Writing SPEF ...
+[INFO RCX-0443] 5400 nets finished
+[INFO RCX-0017] Finished writing SPEF ...
+== setup
+worst slack 48.04
+tns 0.00
+== hold
+worst slack 0.25
+Clock clk
+Latency      CRPR       Skew
+core/u_out/_2278_/CLK ^
+   0.87
+core/u_out/_2310_/CLK ^
+   0.71      0.00       0.16
+max slew
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+core/u_sram_param/addr0[3]              0.04    0.24   -0.20 (VIOLATED)
+core/u_sram_param/addr0[5]              0.04    0.17   -0.13 (VIOLATED)
+core/u_sram_param/addr0[4]              0.04    0.15   -0.11 (VIOLATED)
+core/u_sram_param/addr0[1]              0.04    0.15   -0.11 (VIOLATED)
+core/u_sram_param/addr0[2]              0.04    0.15   -0.11 (VIOLATED)
+core/u_sram_param/addr0[6]              0.04    0.14   -0.10 (VIOLATED)
+core/u_sram_param/addr0[7]              0.04    0.14   -0.10 (VIOLATED)
+core/u_sram_param/addr0[0]              0.04    0.07   -0.03 (VIOLATED)
+core/u_sram_state/addr0[2]              0.04    0.06   -0.02 (VIOLATED)
+core/u_sram_state/addr0[5]              0.04    0.06   -0.02 (VIOLATED)
+core/u_sram_state/addr0[3]              0.04    0.06   -0.02 (VIOLATED)
+core/u_sram_state/addr0[4]              0.04    0.06   -0.02 (VIOLATED)
+core/u_sram_state/addr0[1]              0.04    0.06   -0.02 (VIOLATED)
+core/u_sram_state/addr0[0]              0.04    0.05   -0.01 (VIOLATED)
+max capacitance
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+core/u_sram_param/dout0[11]             0.03    0.03   -0.01 (VIOLATED)
+core/u_sram_state/dout0[3]              0.03    0.03   -0.00 (VIOLATED)
+core/u_sram_param/dout0[9]              0.03    0.03   -0.00 (VIOLATED)
+core/u_sram_state/dout0[5]              0.03    0.03   -0.00 (VIOLATED)
+Design area 448188 u^2 73% utilization.
+== antenna
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+DONE signoff

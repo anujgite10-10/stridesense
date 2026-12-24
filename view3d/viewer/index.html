@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>StrideSense chip in 3D</title>
+    <meta name="description" content="Interactive 3D view of the StrideSense chip layout, a SKY130 design with two memories, a logic column and a ring of I/O pads. Drag to turn it, zoom down to single transistors, switch layers on and off or pull them apart. Dark grey background, coloured metal layers. Also: GDS viewer, chip layout, Tiny Tapeout viewer.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet' type='text/css'>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            font-size: 12px;
+        }
+
+        .textShadow {
+            text-shadow:
+            -1px -1px 0 #202020,
+             0   -1px 0 #202020,
+             1px -1px 0 #202020,
+             1px  0   0 #202020,
+             1px  1px 0 #202020,
+             0    1px 0 #202020,
+            -1px  1px 0 #202020,
+            -1px  0   0 #202020;
+        }
+        
+        #loadingStatus {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            font-size: medium;
+            color: white;
+            font-weight: bold;
+        }
+
+        #dropZone {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300px;
+            height: 200px;
+            border: 2px dashed #666;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        #dropZone.hidden {
+            display: none;
+        }
+        #dropZone.dragover {
+            border-color: #fff;
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        #crossSection {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            margin-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        #instanceClassTitle {
+            font-size: large;
+        }
+
+        #information {
+            font-size: small;
+        }
+
+        .lil-gui { 
+            /* --folder-ident: 4; */
+            --background-color: #181818;
+            /* --widget-color: rgb(0, 89, 134); */
+            /* --padding: 2px; */
+        	--width: 300px;
+	        /* --name-width: 65%; */
+        }
+
+        body { background: #606060; overflow: hidden; }
+        #views { position: absolute; z-index: 5; left: 0; right: 0; bottom: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 0 10px; pointer-events: none; }
+        #views[hidden] { display: none; }
+        #views button { pointer-events: auto; font: 500 14px Roboto, sans-serif; color: #fff; background: #181818; border: 1px solid #8a8a8a; border-radius: 6px; padding: 0 14px; min-height: 44px; cursor: pointer; }
+        #views button[aria-pressed=true] { background: #fff; color: #181818; }
+        #views button:focus-visible { outline: 3px solid #7cc4ff; }
+        #help { max-width: 260px; font-size: 13px; line-height: 1.45; }
+        #help summary { cursor: pointer; padding: 10px 0; }
+        #help[open] { background: #181818e6; padding: 0 12px 12px; border-radius: 6px; }
+        #help a { color: #fff; }
+        @media (max-width: 760px) { #loadingStatus { left: 30%; } .lil-gui.root { --width: 190px; } }
+
+        .selection_link a {
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="crossSection"></div>
+    <div id="loadingStatus">LOADING...</div>
+
+    <div style="position: absolute; color:white; left: 5px; top: 5px;">
+        <div id="instanceClassTitle" class="textShadow">DESIGN</div>
+        <div id="information" class="textShadow"></div>
+        <details class="textShadow" id="help"><summary>Help</summary>
+            Drag: turn<br>Wheel or pinch: zoom<br>Right-drag or two fingers: move<br>Click a part: select it
+            <br><br>Keys
+            <br>1: Hide fill, decap, tap cells
+            <br>2: Hide top cell geometry
+            <br>3: Isolate selection / back
+            <br>4: Zoom to selection
+            <br><br>Logic, wiring and power grid are complete. The two vendor memories and the pads are simplified: no contact dots, and the memories start at metal 1.
+            <br><br>Viewer: <a href="https://github.com/TinyTapeout/tinytapeout_gds_viewer">Tiny Tapeout GDS viewer</a> (Apache 2.0), modified.
+        </details>
+    </div>
+
+    <div id="views" hidden></div>
+
+    <div id="dropZone" class="hidden">
+        <div style="font-size: 18px; margin-bottom: 10px;">Drop GDS file here</div>
+        <div style="font-size: 14px; opacity: 0.8;">or click to select</div>
+    </div>
+
+    <script type="module" src="src/viewer.js"></script>
+</body>
+
+</html>

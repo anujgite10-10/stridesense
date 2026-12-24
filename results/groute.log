@@ -1,0 +1,232 @@
+OpenROAD 2.0-12381-g01bba3695 
+[INFO ORD-0030] Using 2 thread(s).
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin AMUXBUS_A missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin AMUXBUS_B missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin PAD_A_ESD_0_H missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin PAD_A_ESD_1_H missing from liberty cell.
+[WARNING ORD-2001] LEF macro sky130_ef_io__gpiov2_pad_wrapped pin PAD_A_NOESD_H missing from liberty cell.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 892 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 2 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 892.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 97.
+[INFO CTS-0024]  Normalized sink region: [(56.6844, 22.5333), (70.9204, 79.7227)].
+[INFO CTS-0025]     Width:  14.2360.
+[INFO CTS-0026]     Height: 57.1894.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 49
+    Sub-region size: 14.2360 X 28.5947
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 25
+    Sub-region size: 7.1180 X 28.5947
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 13
+    Sub-region size: 7.1180 X 14.2973
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 97.
+[INFO CTS-0018]     Created 106 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 106 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 4:1, 5:1, 6:6, 7:6, 8:14, 9:20, 10:26, 11:18, 12:8, 13:2, 14:2..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 892
+[INFO CTS-0100]  Leaf buffers 97
+[INFO CTS-0101]  Average sink wire length 1038.12 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO RSZ-0058] Using max wire length 2044um.
+Placement Analysis
+---------------------------------
+total displacement       1525.4 u
+average displacement        0.2 u
+max displacement           18.8 u
+original HPWL          274672.6 u
+legalized HPWL         275599.7 u
+delta HPWL                    0 %
+[INFO RSZ-0033] No hold violations found.
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          275599.7 u
+legalized HPWL         275599.7 u
+delta HPWL                    0 %
+[INFO DRT-0149] Reading tech and libs.
+Units:                1000
+Number of layers:     13
+Number of macros:     460
+Number of vias:       25
+Number of viarulegen: 25
+[INFO DRT-0150] Reading design.
+Design:                   stridesense_chip
+Die area:                 ( 0 0 ) ( 1262240 1380400 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     9374
+Number of terminals:      0
+Number of snets:          6
+Number of nets:           5400
+[INFO DRT-0167] List of default vias:
+  Layer mcon
+    default via: L1M1_PR
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 459.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 189719.
+[INFO DRT-0033] mcon shape region query size = 115000.
+[INFO DRT-0033] met1 shape region query size = 35448.
+[INFO DRT-0033] via shape region query size = 15795.
+[INFO DRT-0033] met2 shape region query size = 10251.
+[INFO DRT-0033] via2 shape region query size = 12636.
+[INFO DRT-0033] met3 shape region query size = 9728.
+[INFO DRT-0033] via3 shape region query size = 22236.
+[INFO DRT-0033] met4 shape region query size = 11477.
+[INFO DRT-0033] via4 shape region query size = 2089.
+[INFO DRT-0033] met5 shape region query size = 5805.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 100 pins.
+[INFO DRT-0076]   Complete 200 pins.
+[INFO DRT-0076]   Complete 300 pins.
+[INFO DRT-0076]   Complete 400 pins.
+[INFO DRT-0076]   Complete 500 pins.
+[INFO DRT-0076]   Complete 600 pins.
+[INFO DRT-0076]   Complete 700 pins.
+[INFO DRT-0076]   Complete 800 pins.
+[INFO DRT-0076]   Complete 900 pins.
+[INFO DRT-0077]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1712 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 303 unique inst patterns.
+[INFO DRT-0082]   Complete 1000 groups.
+[INFO DRT-0082]   Complete 2000 groups.
+[INFO DRT-0082]   Complete 3000 groups.
+[INFO DRT-0084]   Complete 3566 groups.
+#scanned instances     = 9374
+#unique  instances     = 459
+#stdCellGenAp          = 10615
+#stdCellValidPlanarAp  = 90
+#stdCellValidViaAp     = 7562
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 19321
+#instTermValidViaApCnt = 0
+#macroGenAp            = 1572
+#macroValidPlanarAp    = 1443
+#macroValidViaAp       = 900
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:57, elapsed time = 00:01:56, memory = 211.58 (MB), peak = 211.43 (MB)
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0019] Found 107 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 106
+[INFO GRT-0003] Macros: 2
+[INFO GRT-0004] Blockages: 16438
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     727822        384945          47.11%
+met2       Vertical       549070        307110          44.07%
+met3       Horizontal     363820        202368          44.38%
+met4       Vertical       220108         67457          69.35%
+met5       Horizontal      72764         22246          69.43%
+---------------------------------------------------------------
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0197] Via related to pin nodes: 32790
+[INFO GRT-0198] Via related Steiner nodes: 793
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 41385
+[INFO GRT-0112] Final usage 3D: 168246
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1            384945         17128            4.45%             0 /  0 /  0
+met2            307110         21150            6.89%             0 /  0 /  0
+met3            202368          3236            1.60%             0 /  0 /  0
+met4             67457          2401            3.56%             0 /  0 /  0
+met5             22246           176            0.79%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           984126         44091            4.48%             0 /  0 /  0
+[INFO GRT-0018] Total wirelength: 424695 um
+[INFO GRT-0014] Routed nets: 5400
+[INFO GRT-0006] Repairing antennas, iteration 1.
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0012] Found 20 antenna violations.
+[INFO GRT-0015] Inserted 29 diodes.
+[INFO GRT-0054] Using detailed placer to place 1 diodes.
+[INFO GRT-0009] rerouting 55 nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 65
+[INFO GRT-0006] Repairing antennas, iteration 2.
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0012] Found 0 antenna violations.
+[INFO DPL-0001] Placed 20627 filler instances.
+worst slack 0.24
+worst slack 48.19
+Clock clk
+Latency      CRPR       Skew
+core/u_out/_2278_/CLK ^
+   0.79
+core/u_out/_2310_/CLK ^
+   0.67      0.00       0.13
+DONE global route

@@ -1,0 +1,2 @@
+RESULT steps=1920 mismatches=0 events=31219 max_wait_cycles=3460 cue_first_step=352
+tb/tb_stridesense.v:79: $finish called at 14119065001000 (1ps)

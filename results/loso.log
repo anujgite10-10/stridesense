@@ -1,0 +1,12 @@
+Daphnet 10 patients
+S01 config 25 1200 [0.794, 0.798, 0.776] AUC 0.936 FI AUC 0.76 | sens/spec chip 99/56 FI 86/58 FI+P 92/65 1074 s
+S02 config 25 1200 [0.739, 0.746, 0.718] AUC 0.879 FI AUC 0.707 | sens/spec chip 52/94 FI 32/81 FI+P 84/80 2672 s
+Daphnet 10 patients
+S03 config 40 1200 [0.74, 0.737] AUC 0.843 FI AUC 0.789 | sens/spec chip 71/85 FI 93/30 FI+P 95/68 310 s
+S04 config 40 1200 [0.757, 0.742] AUC None FI AUC None | sens/spec chip -/91 FI -/65 FI+P -/92 612 s
+S05 config 40 1200 [0.792, 0.785] AUC 0.737 FI AUC 0.602 | sens/spec chip 41/91 FI 43/69 FI+P 63/85 907 s
+S06 config 40 1200 [0.754, 0.738] AUC 0.896 FI AUC 0.711 | sens/spec chip 60/93 FI 45/79 FI+P 69/90 1170 s
+S07 config 40 1200 [0.728, 0.719] AUC 0.923 FI AUC 0.829 | sens/spec chip 87/84 FI 72/80 FI+P 84/82 1520 s
+S08 config 25 1200 [0.728, 0.737] AUC 0.792 FI AUC 0.76 | sens/spec chip 81/64 FI 90/52 FI+P 96/36 1848 s
+S09 config 25 1200 [0.727, 0.753] AUC 0.942 FI AUC 0.825 | sens/spec chip 80/93 FI 85/66 FI+P 81/84 2038 s
+S10 config 25 1200 [0.753, 0.765] AUC None FI AUC None | sens/spec chip -/97 FI -/74 FI+P -/73 2290 s

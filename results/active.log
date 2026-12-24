@@ -1,0 +1,4 @@
+VCD info: dumpfile results/active.vcd opened for output.
+RESULT steps=24 mismatches=0 events=162 max_wait_cycles=2880 cue_first_step=-1
+ACTIVE_NS 145979001
+tb/tb_stridesense.v:78: $finish called at 246091001000 (1ps)

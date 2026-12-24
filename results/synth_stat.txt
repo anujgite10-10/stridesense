@@ -1,0 +1,547 @@
+
+18. Printing statistics.
+
+=== event_fifo ===
+
+   Number of wires:                472
+   Number of wire bits:            634
+   Number of public wires:          44
+   Number of public wire bits:     206
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                619
+     sky130_fd_sc_hd__a2111oi_0      5
+     sky130_fd_sc_hd__a21o_1         1
+     sky130_fd_sc_hd__a21oi_1        7
+     sky130_fd_sc_hd__a221oi_1       1
+     sky130_fd_sc_hd__a222oi_1      11
+     sky130_fd_sc_hd__a22o_1         3
+     sky130_fd_sc_hd__a22oi_1       62
+     sky130_fd_sc_hd__a31oi_1        3
+     sky130_fd_sc_hd__a32o_1         1
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and4_1         1
+     sky130_fd_sc_hd__clkinv_1       1
+     sky130_fd_sc_hd__dfrtp_1      186
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      3
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      5
+     sky130_fd_sc_hd__mux2_1       181
+     sky130_fd_sc_hd__nand2_1       36
+     sky130_fd_sc_hd__nand2b_1       8
+     sky130_fd_sc_hd__nand3_1       18
+     sky130_fd_sc_hd__nand3b_1       1
+     sky130_fd_sc_hd__nand4_1       15
+     sky130_fd_sc_hd__nor2_1        19
+     sky130_fd_sc_hd__nor2b_1        1
+     sky130_fd_sc_hd__nor3_1        36
+     sky130_fd_sc_hd__nor3b_1        3
+     sky130_fd_sc_hd__nor4_1         2
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o21a_1         1
+     sky130_fd_sc_hd__o21ai_0        1
+     sky130_fd_sc_hd__or3_1          1
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__or4b_1         3
+
+   Chip area for module '\event_fifo': 8224.137600
+     of which used for sequential elements: 4654.464000 (56.60%)
+
+=== gpio_in ===
+
+   Number of wires:                  5
+   Number of wire bits:              5
+   Number of public wires:           5
+   Number of public wire bits:       5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     sky130_ef_io__gpiov2_pad_wrapped      1
+     sky130_fd_sc_hd__conb_1         1
+
+   Area for cell type \sky130_ef_io__gpiov2_pad_wrapped is unknown!
+
+   Chip area for module '\gpio_in': 3.753600
+     of which used for sequential elements: 4654.464000 (124000.00%)
+
+=== gpio_out ===
+
+   Number of wires:                  5
+   Number of wire bits:              5
+   Number of public wires:           5
+   Number of public wire bits:       5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     sky130_ef_io__gpiov2_pad_wrapped      1
+     sky130_fd_sc_hd__conb_1         1
+
+   Area for cell type \sky130_ef_io__gpiov2_pad_wrapped is unknown!
+
+   Chip area for module '\gpio_out': 3.753600
+     of which used for sequential elements: 4654.464000 (124000.00%)
+
+=== readout ===
+
+   Number of wires:               1140
+   Number of wire bits:           1340
+   Number of public wires:          23
+   Number of public wire bits:     223
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1205
+     sky130_fd_sc_hd__a2111oi_0      2
+     sky130_fd_sc_hd__a211o_1        2
+     sky130_fd_sc_hd__a211oi_1       9
+     sky130_fd_sc_hd__a21boi_0      16
+     sky130_fd_sc_hd__a21o_1        12
+     sky130_fd_sc_hd__a21oi_1       47
+     sky130_fd_sc_hd__a221o_1        1
+     sky130_fd_sc_hd__a221oi_1       7
+     sky130_fd_sc_hd__a222oi_1       1
+     sky130_fd_sc_hd__a22o_1        20
+     sky130_fd_sc_hd__a22oi_1        4
+     sky130_fd_sc_hd__a2bb2oi_1      2
+     sky130_fd_sc_hd__a311oi_1       7
+     sky130_fd_sc_hd__a31o_1         2
+     sky130_fd_sc_hd__a31oi_1       11
+     sky130_fd_sc_hd__a32o_1        15
+     sky130_fd_sc_hd__a32oi_1        1
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and2_0        33
+     sky130_fd_sc_hd__and3_1         3
+     sky130_fd_sc_hd__clkinv_1      33
+     sky130_fd_sc_hd__dfrtp_1       86
+     sky130_fd_sc_hd__lpflow_inputiso1p_1     28
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     19
+     sky130_fd_sc_hd__maj3_1        28
+     sky130_fd_sc_hd__mux2i_1        9
+     sky130_fd_sc_hd__nand2_1      177
+     sky130_fd_sc_hd__nand2b_1      31
+     sky130_fd_sc_hd__nand3_1       22
+     sky130_fd_sc_hd__nand3b_1       6
+     sky130_fd_sc_hd__nand4_1        6
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nor2_1       124
+     sky130_fd_sc_hd__nor2b_1        3
+     sky130_fd_sc_hd__nor3_1        30
+     sky130_fd_sc_hd__nor3b_1        1
+     sky130_fd_sc_hd__nor4_1         8
+     sky130_fd_sc_hd__o2111ai_1      3
+     sky130_fd_sc_hd__o211a_1        3
+     sky130_fd_sc_hd__o211ai_1      14
+     sky130_fd_sc_hd__o21a_1        19
+     sky130_fd_sc_hd__o21ai_0       97
+     sky130_fd_sc_hd__o21bai_1       6
+     sky130_fd_sc_hd__o221ai_1       2
+     sky130_fd_sc_hd__o22a_1         4
+     sky130_fd_sc_hd__o22ai_1       14
+     sky130_fd_sc_hd__o311ai_0       7
+     sky130_fd_sc_hd__o31a_1         1
+     sky130_fd_sc_hd__o31ai_1       15
+     sky130_fd_sc_hd__o32ai_1        1
+     sky130_fd_sc_hd__o41ai_1        4
+     sky130_fd_sc_hd__or3_1          5
+     sky130_fd_sc_hd__or4_1          5
+     sky130_fd_sc_hd__or4b_1         2
+     sky130_fd_sc_hd__xnor2_1      120
+     sky130_fd_sc_hd__xor2_1        75
+
+   Chip area for module '\readout': 9082.460800
+     of which used for sequential elements: 6806.528000 (74.94%)
+
+=== resonator_core ===
+
+   Number of wires:               1152
+   Number of wire bits:           1508
+   Number of public wires:          24
+   Number of public wire bits:     380
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1392
+     sky130_fd_sc_hd__a2111oi_0      2
+     sky130_fd_sc_hd__a211o_1        1
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21boi_0       5
+     sky130_fd_sc_hd__a21o_1        31
+     sky130_fd_sc_hd__a21oi_1       77
+     sky130_fd_sc_hd__a221oi_1       1
+     sky130_fd_sc_hd__a222oi_1      22
+     sky130_fd_sc_hd__a22o_1        21
+     sky130_fd_sc_hd__a22oi_1        9
+     sky130_fd_sc_hd__a311oi_1       2
+     sky130_fd_sc_hd__a31o_1         3
+     sky130_fd_sc_hd__a31oi_1        4
+     sky130_fd_sc_hd__a32o_1        14
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and2_0        14
+     sky130_fd_sc_hd__and3_1         3
+     sky130_fd_sc_hd__and4_1         2
+     sky130_fd_sc_hd__buf_1          1
+     sky130_fd_sc_hd__clkinv_1      60
+     sky130_fd_sc_hd__dfrtp_1      231
+     sky130_fd_sc_hd__lpflow_inputiso1p_1     15
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      7
+     sky130_fd_sc_hd__maj3_1        40
+     sky130_fd_sc_hd__mux2_1       120
+     sky130_fd_sc_hd__mux2i_1       18
+     sky130_fd_sc_hd__nand2_1      171
+     sky130_fd_sc_hd__nand2b_1      25
+     sky130_fd_sc_hd__nand3_1       30
+     sky130_fd_sc_hd__nand3b_1       2
+     sky130_fd_sc_hd__nand4_1        5
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nor2_1        87
+     sky130_fd_sc_hd__nor2b_1        8
+     sky130_fd_sc_hd__nor3_1         9
+     sky130_fd_sc_hd__nor4_1         1
+     sky130_fd_sc_hd__o211ai_1       2
+     sky130_fd_sc_hd__o21a_1        24
+     sky130_fd_sc_hd__o21ai_0      126
+     sky130_fd_sc_hd__o21bai_1       3
+     sky130_fd_sc_hd__o221ai_1       3
+     sky130_fd_sc_hd__o22ai_1        6
+     sky130_fd_sc_hd__o311a_1        3
+     sky130_fd_sc_hd__o311ai_0       1
+     sky130_fd_sc_hd__o31a_1         4
+     sky130_fd_sc_hd__o31ai_1        7
+     sky130_fd_sc_hd__o32a_1         2
+     sky130_fd_sc_hd__o41a_1         1
+     sky130_fd_sc_hd__o41ai_1        6
+     sky130_fd_sc_hd__or3_1          6
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__xnor2_1       95
+     sky130_fd_sc_hd__xor2_1        58
+
+   Chip area for module '\resonator_core': 13529.225600
+     of which used for sequential elements: 12587.072000 (93.04%)
+
+=== sequencer ===
+
+   Number of wires:                394
+   Number of wire bits:            627
+   Number of public wires:          47
+   Number of public wire bits:     280
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                514
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21boi_0       1
+     sky130_fd_sc_hd__a21o_1         2
+     sky130_fd_sc_hd__a21oi_1       25
+     sky130_fd_sc_hd__a221oi_1       6
+     sky130_fd_sc_hd__a222oi_1      22
+     sky130_fd_sc_hd__a22o_1         2
+     sky130_fd_sc_hd__a22oi_1       12
+     sky130_fd_sc_hd__a311oi_1       1
+     sky130_fd_sc_hd__a31o_1         2
+     sky130_fd_sc_hd__a31oi_1        7
+     sky130_fd_sc_hd__a41o_1         1
+     sky130_fd_sc_hd__a41oi_1        2
+     sky130_fd_sc_hd__and2_0         5
+     sky130_fd_sc_hd__and3_1         4
+     sky130_fd_sc_hd__and3b_1        2
+     sky130_fd_sc_hd__and4_1         4
+     sky130_fd_sc_hd__and4b_1        1
+     sky130_fd_sc_hd__clkinv_1       4
+     sky130_fd_sc_hd__conb_1         2
+     sky130_fd_sc_hd__dfrtp_1      125
+     sky130_fd_sc_hd__dfstp_2        5
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      1
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      5
+     sky130_fd_sc_hd__mux2_1        84
+     sky130_fd_sc_hd__mux2i_1        1
+     sky130_fd_sc_hd__nand2_1       62
+     sky130_fd_sc_hd__nand2b_1       2
+     sky130_fd_sc_hd__nand3_1       16
+     sky130_fd_sc_hd__nand3b_1       3
+     sky130_fd_sc_hd__nand4_1        5
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nor2_1        33
+     sky130_fd_sc_hd__nor2b_1        1
+     sky130_fd_sc_hd__nor3_1         6
+     sky130_fd_sc_hd__nor3b_1        8
+     sky130_fd_sc_hd__nor4_1         3
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o211ai_1       1
+     sky130_fd_sc_hd__o21a_1         1
+     sky130_fd_sc_hd__o21ai_0       22
+     sky130_fd_sc_hd__o31a_1         2
+     sky130_fd_sc_hd__o31ai_1        4
+     sky130_fd_sc_hd__or3_1          1
+     sky130_fd_sc_hd__xnor2_1        7
+     sky130_fd_sc_hd__xor2_1         8
+
+   Chip area for module '\sequencer': 5973.228800
+     of which used for sequential elements: 15846.448000 (265.29%)
+
+=== spi_slave ===
+
+   Number of wires:                199
+   Number of wire bits:            288
+   Number of public wires:          22
+   Number of public wire bits:     111
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                263
+     sky130_fd_sc_hd__a211oi_1       3
+     sky130_fd_sc_hd__a21oi_1       21
+     sky130_fd_sc_hd__a22o_1         1
+     sky130_fd_sc_hd__a2bb2oi_1      1
+     sky130_fd_sc_hd__a311oi_1       1
+     sky130_fd_sc_hd__a31oi_1        1
+     sky130_fd_sc_hd__a32o_1         1
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and2_0         2
+     sky130_fd_sc_hd__and4_1         2
+     sky130_fd_sc_hd__clkinv_1       3
+     sky130_fd_sc_hd__dfrtp_1       83
+     sky130_fd_sc_hd__dfstp_2        3
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      2
+     sky130_fd_sc_hd__mux2_1        44
+     sky130_fd_sc_hd__mux2i_1       15
+     sky130_fd_sc_hd__nand2_1       22
+     sky130_fd_sc_hd__nand2b_1       2
+     sky130_fd_sc_hd__nand3_1        2
+     sky130_fd_sc_hd__nand3b_1       1
+     sky130_fd_sc_hd__nand4_1        3
+     sky130_fd_sc_hd__nor2_1        30
+     sky130_fd_sc_hd__nor3_1         1
+     sky130_fd_sc_hd__nor4_1         2
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o211a_1        1
+     sky130_fd_sc_hd__o211ai_1       2
+     sky130_fd_sc_hd__o21a_1         1
+     sky130_fd_sc_hd__o21ai_0        2
+     sky130_fd_sc_hd__o21bai_1       1
+     sky130_fd_sc_hd__o22ai_1        2
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__or3_1          2
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__xnor2_1        2
+
+   Chip area for module '\spi_slave': 3413.273600
+     of which used for sequential elements: 18002.265600 (527.42%)
+
+=== spike_encoder ===
+
+   Number of wires:                698
+   Number of wire bits:            883
+   Number of public wires:          22
+   Number of public wire bits:     207
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                847
+     sky130_fd_sc_hd__a211oi_1       3
+     sky130_fd_sc_hd__a21o_1         3
+     sky130_fd_sc_hd__a21oi_1       34
+     sky130_fd_sc_hd__a221o_1        1
+     sky130_fd_sc_hd__a221oi_1      13
+     sky130_fd_sc_hd__a222oi_1      20
+     sky130_fd_sc_hd__a22o_1         3
+     sky130_fd_sc_hd__a22oi_1       15
+     sky130_fd_sc_hd__a2bb2oi_1      1
+     sky130_fd_sc_hd__a31oi_1        2
+     sky130_fd_sc_hd__a41oi_1        2
+     sky130_fd_sc_hd__and2_0         6
+     sky130_fd_sc_hd__and3_1         1
+     sky130_fd_sc_hd__and3b_1        1
+     sky130_fd_sc_hd__and4b_1        1
+     sky130_fd_sc_hd__clkinv_1      16
+     sky130_fd_sc_hd__dfrtp_1      169
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      4
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      3
+     sky130_fd_sc_hd__maj3_1        13
+     sky130_fd_sc_hd__mux2_1        37
+     sky130_fd_sc_hd__mux2i_1        9
+     sky130_fd_sc_hd__nand2_1      162
+     sky130_fd_sc_hd__nand2b_1       4
+     sky130_fd_sc_hd__nand3_1       13
+     sky130_fd_sc_hd__nand3b_1       1
+     sky130_fd_sc_hd__nand4_1        4
+     sky130_fd_sc_hd__nor2_1        40
+     sky130_fd_sc_hd__nor2b_1        1
+     sky130_fd_sc_hd__nor3_1         7
+     sky130_fd_sc_hd__nor4_1         3
+     sky130_fd_sc_hd__nor4b_1        5
+     sky130_fd_sc_hd__nor4bb_1       3
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o211ai_1       2
+     sky130_fd_sc_hd__o21a_1         7
+     sky130_fd_sc_hd__o21ai_0      157
+     sky130_fd_sc_hd__o21bai_1       1
+     sky130_fd_sc_hd__o221ai_1       2
+     sky130_fd_sc_hd__o22a_1         1
+     sky130_fd_sc_hd__o22ai_1        7
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__o311a_1        2
+     sky130_fd_sc_hd__o31ai_1       13
+     sky130_fd_sc_hd__o41a_1         1
+     sky130_fd_sc_hd__o41ai_1        1
+     sky130_fd_sc_hd__xnor2_1       41
+     sky130_fd_sc_hd__xor2_1        10
+
+   Chip area for module '\spike_encoder': 8299.209600
+     of which used for sequential elements: 22231.321600 (267.87%)
+
+=== stridesense_chip ===
+
+   Number of wires:                 13
+   Number of wire bits:             15
+   Number of public wires:          13
+   Number of public wire bits:      15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 16
+     gpio_in                         5
+     gpio_out                        7
+     sky130_fd_sc_hd__conb_1         1
+     sky130_fd_sc_hd__dfrtp_1        1
+     sky130_fd_sc_hd__dfrtp_4        1
+     stridesense_core                1
+
+   Area for cell type \stridesense_core is unknown!
+   Area for cell type \gpio_in is unknown!
+   Area for cell type \gpio_out is unknown!
+
+   Chip area for module '\stridesense_chip': 57.555200
+     of which used for sequential elements: 22285.123200 (38719.57%)
+
+=== stridesense_core ===
+
+   Number of wires:                114
+   Number of wire bits:            429
+   Number of public wires:          54
+   Number of public wire bits:     369
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 68
+     event_fifo                      1
+     readout                         1
+     resonator_core                  1
+     sequencer                       1
+     sky130_fd_sc_hd__conb_1        28
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     32
+     sky130_sram_1kbyte_1rw1r_32x256_8      2
+     spi_slave                       1
+     spike_encoder                   1
+
+   Area for cell type \spi_slave is unknown!
+   Area for cell type \spike_encoder is unknown!
+   Area for cell type \event_fifo is unknown!
+   Area for cell type \resonator_core is unknown!
+   Area for cell type \readout is unknown!
+   Area for cell type \sequencer is unknown!
+   Area for cell type \sky130_sram_1kbyte_1rw1r_32x256_8 is unknown!
+
+   Chip area for module '\stridesense_core': 305.292800
+     of which used for sequential elements: 22285.123200 (7299.59%)
+
+=== design hierarchy ===
+
+   stridesense_chip                  1
+     gpio_in                         5
+     gpio_out                        7
+     stridesense_core                1
+       event_fifo                    1
+       readout                       1
+       resonator_core                1
+       sequencer                     1
+       spi_slave                     1
+       spike_encoder                 1
+
+   Number of wires:               4242
+   Number of wire bits:           5784
+   Number of public wires:         309
+   Number of public wire bits:    1851
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4929
+     sky130_ef_io__gpiov2_pad_wrapped     12
+     sky130_fd_sc_hd__a2111oi_0      9
+     sky130_fd_sc_hd__a211o_1        3
+     sky130_fd_sc_hd__a211oi_1      17
+     sky130_fd_sc_hd__a21boi_0      22
+     sky130_fd_sc_hd__a21o_1        49
+     sky130_fd_sc_hd__a21oi_1      211
+     sky130_fd_sc_hd__a221o_1        2
+     sky130_fd_sc_hd__a221oi_1      28
+     sky130_fd_sc_hd__a222oi_1      76
+     sky130_fd_sc_hd__a22o_1        50
+     sky130_fd_sc_hd__a22oi_1      102
+     sky130_fd_sc_hd__a2bb2oi_1      4
+     sky130_fd_sc_hd__a311oi_1      11
+     sky130_fd_sc_hd__a31o_1         7
+     sky130_fd_sc_hd__a31oi_1       28
+     sky130_fd_sc_hd__a32o_1        31
+     sky130_fd_sc_hd__a32oi_1        1
+     sky130_fd_sc_hd__a41o_1         1
+     sky130_fd_sc_hd__a41oi_1        8
+     sky130_fd_sc_hd__and2_0        60
+     sky130_fd_sc_hd__and3_1        11
+     sky130_fd_sc_hd__and3b_1        3
+     sky130_fd_sc_hd__and4_1         9
+     sky130_fd_sc_hd__and4b_1        2
+     sky130_fd_sc_hd__buf_1          1
+     sky130_fd_sc_hd__clkinv_1     117
+     sky130_fd_sc_hd__conb_1        43
+     sky130_fd_sc_hd__dfrtp_1      881
+     sky130_fd_sc_hd__dfrtp_4        1
+     sky130_fd_sc_hd__dfstp_2        8
+     sky130_fd_sc_hd__lpflow_inputiso1p_1     53
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     71
+     sky130_fd_sc_hd__maj3_1        81
+     sky130_fd_sc_hd__mux2_1       466
+     sky130_fd_sc_hd__mux2i_1       52
+     sky130_fd_sc_hd__nand2_1      630
+     sky130_fd_sc_hd__nand2b_1      72
+     sky130_fd_sc_hd__nand3_1      101
+     sky130_fd_sc_hd__nand3b_1      14
+     sky130_fd_sc_hd__nand4_1       38
+     sky130_fd_sc_hd__nand4b_1       3
+     sky130_fd_sc_hd__nor2_1       333
+     sky130_fd_sc_hd__nor2b_1       14
+     sky130_fd_sc_hd__nor3_1        89
+     sky130_fd_sc_hd__nor3b_1       12
+     sky130_fd_sc_hd__nor4_1        19
+     sky130_fd_sc_hd__nor4b_1        8
+     sky130_fd_sc_hd__nor4bb_1       3
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1      3
+     sky130_fd_sc_hd__o211a_1        4
+     sky130_fd_sc_hd__o211ai_1      21
+     sky130_fd_sc_hd__o21a_1        53
+     sky130_fd_sc_hd__o21ai_0      405
+     sky130_fd_sc_hd__o21bai_1      11
+     sky130_fd_sc_hd__o221ai_1       7
+     sky130_fd_sc_hd__o22a_1         5
+     sky130_fd_sc_hd__o22ai_1       29
+     sky130_fd_sc_hd__o2bb2ai_1      2
+     sky130_fd_sc_hd__o311a_1        5
+     sky130_fd_sc_hd__o311ai_0       8
+     sky130_fd_sc_hd__o31a_1         7
+     sky130_fd_sc_hd__o31ai_1       39
+     sky130_fd_sc_hd__o32a_1         2
+     sky130_fd_sc_hd__o32ai_1        1
+     sky130_fd_sc_hd__o41a_1         2
+     sky130_fd_sc_hd__o41ai_1       11
+     sky130_fd_sc_hd__or3_1         15
+     sky130_fd_sc_hd__or4_1          8
+     sky130_fd_sc_hd__or4b_1         5
+     sky130_fd_sc_hd__xnor2_1      265
+     sky130_fd_sc_hd__xor2_1       151
+     sky130_sram_1kbyte_1rw1r_32x256_8      2
+
+   Chip area for top module '\stridesense_chip': 48929.427200
+     of which used for sequential elements: 22231.321600 (45.44%)
+

@@ -1,0 +1,6 @@
+Reading /tmp/final_core.gds ..
+    0.6s DRC section
+    0.6s BEOL section
+  109.7s OFFGRID-ANGLES section
+  113.0s Writing report database: /tmp/drc_final.lyrdb ..
+  113.0s Total violations: 0

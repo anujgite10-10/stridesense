@@ -1,0 +1,30 @@
+library (io_stub) {
+  comment : "Assumed pad timing: the open PDK checkout has no Liberty file for this pad.";
+  delay_model : table_lookup; time_unit : "1ns"; voltage_unit : "1V"; current_unit : "1mA";
+  leakage_power_unit : "1nW"; pulling_resistance_unit : "1kohm"; capacitive_load_unit (1, pf);
+  nom_voltage : 1.8; nom_temperature : 25; nom_process : 1;
+  input_threshold_pct_rise : 50; input_threshold_pct_fall : 50; output_threshold_pct_rise : 50; output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20; slew_lower_threshold_pct_fall : 20; slew_upper_threshold_pct_rise : 80; slew_upper_threshold_pct_fall : 80;
+  type (dm) { base_type : array; data_type : bit; bit_width : 3; bit_from : 2; bit_to : 0; downto : true; }
+  cell (sky130_ef_io__gpiov2_pad_wrapped) { area : 16877; pad_cell : true; dont_touch : true;
+    pin (PAD) { direction : inout; capacitance : 1.0; }
+    pin (IN) { direction : output; max_capacitance : 0.5; }
+    pin (IN_H) { direction : output; } pin (TIE_HI_ESD) { direction : output; } pin (TIE_LO_ESD) { direction : output; }
+    pin (OUT) { direction : input; capacitance : 0.02; }
+    pin (OE_N) { direction : input; capacitance : 0.02; }
+    pin (INP_DIS) { direction : input; capacitance : 0.02; }
+    pin (HLD_H_N) { direction : input; capacitance : 0.02; }
+    pin (ENABLE_H) { direction : input; capacitance : 0.02; }
+    pin (ENABLE_VDDA_H) { direction : input; capacitance : 0.02; }
+    pin (ENABLE_INP_H) { direction : input; capacitance : 0.02; }
+    pin (ENABLE_VSWITCH_H) { direction : input; capacitance : 0.02; }
+    pin (ENABLE_VDDIO) { direction : input; capacitance : 0.02; }
+    pin (IB_MODE_SEL) { direction : input; capacitance : 0.02; }
+    pin (VTRIP_SEL) { direction : input; capacitance : 0.02; }
+    pin (SLOW) { direction : input; capacitance : 0.02; }
+    pin (HLD_OVR) { direction : input; capacitance : 0.02; }
+    pin (ANALOG_EN) { direction : input; capacitance : 0.02; }
+    pin (ANALOG_SEL) { direction : input; capacitance : 0.02; }
+    pin (ANALOG_POL) { direction : input; capacitance : 0.02; }
+    bus (DM) { bus_type : dm; direction : input; capacitance : 0.02; }
+  } }

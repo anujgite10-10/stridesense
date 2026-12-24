@@ -1,0 +1,58 @@
+Startpoint: u_rs1 (rising edge-triggered flip-flop clocked by clk)
+Endpoint: core/u_neu/_2445_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: ss
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   1.50    1.50   clock network delay (propagated)
+   0.00    1.50 ^ u_rs1/CLK (sky130_fd_sc_hd__dfrtp_4)
+   1.50    3.00 ^ u_rs1/Q (sky130_fd_sc_hd__dfrtp_4)
+   0.01    3.01 ^ core/u_neu/_2445_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           3.01   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   1.50    1.50   clock network delay (propagated)
+   0.10    1.60   clock uncertainty
+   0.00    1.60   clock reconvergence pessimism
+           1.60 ^ core/u_neu/_2445_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.94    2.54   library removal time
+           2.54   data required time
+---------------------------------------------------------
+           2.54   data required time
+          -3.01   data arrival time
+---------------------------------------------------------
+           0.47   slack (MET)
+
+
+Startpoint: core/u_spi/_436_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: core/u_spi/_437_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+Corner: ss
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   1.42    1.42   clock network delay (propagated)
+   0.00    1.42 ^ core/u_spi/_436_/CLK (sky130_fd_sc_hd__dfstp_1)
+   0.72    2.14 v core/u_spi/_436_/Q (sky130_fd_sc_hd__dfstp_1)
+   0.00    2.14 v core/u_spi/_437_/D (sky130_fd_sc_hd__dfstp_4)
+           2.14   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   1.43    1.43   clock network delay (propagated)
+   0.10    1.53   clock uncertainty
+   0.00    1.53   clock reconvergence pessimism
+           1.53 ^ core/u_spi/_437_/CLK (sky130_fd_sc_hd__dfstp_4)
+   0.01    1.54   library hold time
+           1.54   data required time
+---------------------------------------------------------
+           1.54   data required time
+          -2.14   data arrival time
+---------------------------------------------------------
+           0.60   slack (MET)
+
+

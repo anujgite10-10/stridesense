@@ -1,0 +1,31 @@
+{
+ "area": {
+  "Clock + buffers": 7697.382400000267,
+  "Sequencer": 7104.313600000042,
+  "Spike encoder": 9701.804799999989,
+  "Event FIFO": 9546.656000000017,
+  "Resonator core": 14575.228799999895,
+  "Readout + cue": 10914.217599999944,
+  "SPI port": 3734.831999999992
+ },
+ "power": {
+  "SPI port": 1.844181636722,
+  "Spike encoder": 3.431782165576,
+  "Event FIFO": 3.8231040724900005,
+  "Sequencer": 2.7228381214399997,
+  "Resonator core": 5.4439500876,
+  "Readout + cue": 1.754150765848,
+  "Parameter SRAM": 28.621,
+  "State SRAM": 28.621,
+  "Clock tree": 11.847993150324001
+ },
+ "power_title": "Power by block (\u00b5W, 500 kHz)",
+ "note": "Post-layout estimate, typical corner. SRAM area (191 thousand \u00b5m\u00b2 each) not shown at left; pads excluded",
+ "idle_uW": 86.802,
+ "active_uW": 88.11,
+ "step_nJ": 7.955855554499955,
+ "setup": 48.04,
+ "hold": 0.25,
+ "antenna": 0,
+ "cell_area": 63274.435200000145
+}
